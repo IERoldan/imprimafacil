@@ -1,0 +1,7 @@
+{
+  "name": "ImprimaFácil - Printing Solutions",
+  "description": "Professional printing maintenance and repair services for Northern Argentina (Tucumán, Salta, and Jujuy). Featuring specialized technical support and supply sales.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
